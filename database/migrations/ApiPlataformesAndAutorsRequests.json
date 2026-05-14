@@ -1,0 +1,35 @@
+POST http://127.0.0.1:8000/api/autors
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nom": "Nintendo",
+  "nacionalitat": "Japan"
+}
+
+###
+POST http://127.0.0.1:8000/api/plataformes
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nom": "PC"
+}
+
+###
+POST http://127.0.0.1:8000/api/plataformes
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nom": "PlayStation"
+}
+
+###
+POST http://127.0.0.1:8000/api/plataformes
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nom": "Xbox"
+}
